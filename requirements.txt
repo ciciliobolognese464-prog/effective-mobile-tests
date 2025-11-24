@@ -1,0 +1,12 @@
+﻿# Python 3.10 dependencies for UI auto-tests with Playwright
+# Playwright
+playwright==1.40.0
+pytest-playwright==0.4.3
+
+# Allure reporting
+allure-pytest==2.13.2
+
+# Pytest framework
+pytest==7.4.3
+pytest-html==4.1.1
+pytest-xdist==3.5.0
